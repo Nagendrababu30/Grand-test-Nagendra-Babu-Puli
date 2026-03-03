@@ -1,0 +1,40 @@
+body{
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    max-width: 1000px;
+    width: 100%;
+    border: 1px solid black;
+    padding: 10px;
+    display: flex;
+    gap: 20px;
+}
+
+.card-container{
+    max-width: 300px;
+    width: 100%;
+    background-color: aliceblue;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.details{
+    padding: 10px;
+}
+
+.btn{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+@media screen and (max-width: 700px) {
+    .container{
+        flex-direction: column;
+    }
+}
